@@ -1,0 +1,59 @@
+1. "Fork a repo":http://help.github.com/fork-a-repo/ **https://github.com/rusya7/JLV**.
+
+2. Clone the **JLV** project to your local pc (**username** - your Github user account name):
+```
+$ git clone git@github.com:username/JLV.git
+```
+3. Configure remotes:
+```
+$ cd JLV
+$ git remote add upstream git@github.com:rusya7/JLV.git
+```
+4. Create a branch for new issue (the branch name should be as "issue[number]". E.g. - "issue7"):
+```
+$ git checkout -b issue[number]
+```
+5. Develop on **issue[number]** branch, but **Do not merge the upstream master with your development branch!!**
+
+6. Commit changes to **issue[number]** branch (commit message should be as "Issue #[issue number]: [issue title]". E.g. - "Issue #5: Create a simple server for logging events"):
+```
+$ git add .
+$ git commit -m "commit message"
+```
+7. Push branch to Github:
+```
+$ git push origin issue[number]
+```
+8. Repeat steps 5-7 till development is complete.
+9. Fetch upstream changes that were done by other contributors:
+```
+$ git fetch upstream
+```
+10. Update local master:
+```
+$ git checkout master
+$ git pull upstream master
+```
+11. Rebase **issue[number]** branch on top of the upstream master:
+```
+$ git checkout issue[number]
+$ git rebase master
+```
+12. In the process of the **rebase**, it may discover conflicts. In that case it will stop and allow you to fix the conflicts. After fixing conflicts, use **git add .** to update the index with those contents, and then just run:
+```
+$ git rebase --continue
+```
+13. Push branch to GitHub (force changes to your issue branch, it is not a common branch). Rebasing means recreation of commits, so noway to push without force. NEVER force to common branch.:
+```
+$ git push origin issue[number] --force
+```
+14. Send a "Pull Request":http://help.github.com/send-pull-requests/.
+**Attention**: Please, recheck that in your pull request you send only your changes, and no other changes!!
+Check it by command:
+```
+$ git diff issue[number] upstream/master
+```
+
+The "source of wisdom":https://github.com/sevntu-checkstyle/sevntu.checkstyle/wiki/Development-workflow-with-Git%3A-Fork%2C-Branching%2C-Commits%2C-and-Pull-Request.
+
+More detailed information you can find on "Git-Workflow":https://github.com/diaspora/diaspora/wiki/Git-Workflow, "Git-rebase":http://kernel.org/pub/software/scm/git/docs/git-rebase.html and "Rebasing":http://book.git-scm.com/4_rebasing.html.
