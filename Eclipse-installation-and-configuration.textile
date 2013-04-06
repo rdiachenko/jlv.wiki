@@ -42,3 +42,4 @@ Location: JLV/eclipse-configs/jlv_checkstyle.xml
 - In the opened dialog choose preferences file:
 From preference file: JLV/eclipse-configs/eclipse-compiler-warnings.epf
 - Press Finish
+```
