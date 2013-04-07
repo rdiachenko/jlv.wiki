@@ -1,4 +1,4 @@
-In order to test JLV Eclipse plugin, Eclipse Run configuration should be created. Go to *Run Configurations* and create a new configuration for *Eclipse Application*. Look at the following screenshots for more details:
+In order to test JLV Eclipse plugin, Eclipse Run configuration should be created. Go to *Run Configurations* and create a new configuration for *Eclipse Application*. Look at the following screenshots for more details:<br/>
 !https://raw.github.com/rusya7/JLV/gh-pages/wiki-pages-content/eclipse_run_configuration/jlvEclipseRunConfigurationMain.png(JLV Eclipse plugin's run configuration: Main tab)!
 <br/>
 *To turn on log4j configuration for JLV Eclipse plugin add this property to VM arguments in Run configuration (look at the next screenshot):*
