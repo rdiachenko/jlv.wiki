@@ -24,7 +24,7 @@ $ git commit -m "commit message"
 ```
 $ git push origin issue[number]
 ```
-8. Repeat steps 5-7 till development is complete.
+8. Repeat steps 5-7 till development is complete. Last commit should have the following format: "Issue #[issue number]: [issue title] - fixed"
 9. Fetch upstream changes that were done by other contributors:
 ```
 $ git fetch upstream
