@@ -19,27 +19,27 @@ Update site - http://download.eclipse.org/egit/updates
 ```
 Update site - http://eclipse-cs.sf.net/update/
 ```
-6. Configure Eclipse formatter:
+6. Copy JLV/eclipse-configs into your eclipse folder
+6.1. Configure Eclipse formatter:
 ```
 - Go to Window > Preferences > Java > Code Style > Formatter
-- Import JLV/eclipse-configs/jlv_formatter_profile.xml
+- Import eclipse/eclipse-configs/jlv_formatter_profile.xml
 - Press Apply and Ok
 ```
-7. Create Checkstyle configuration:
+6.2. Configure Eclipse clean up profile:
+```
+- Go to Window > Preferences > Java > Code Style > Clean Up
+- Import eclipse/eclipse-configs/jlv_cleanup_profile.xml
+- Press Apply and Ok
+```
+6.3. Create Checkstyle configuration:
 ```
 - Go to Widnow > Preferences > Checkstyle
 - Press "New" button and in the opened dialog fill the fields as follows:
 Type: External Configuration File
 Name: JLV Checkstyle config
-Location: JLV/eclipse-configs/jlv_checkstyle.xml
+Location: eclipse/eclipse-configs/jlv_checkstyle.xml
 - Press Ok
 - Choose "JLV Checkstyle config" and press "Set as Default"
 - Press Ok
-```
-8. Import java compiler preferences:
-```
-- Go to File > Import > General > Preferences
-- In the opened dialog choose preferences file:
-From preference file: JLV/eclipse-configs/eclipse-compiler-warnings.epf
-- Press Finish
 ```
