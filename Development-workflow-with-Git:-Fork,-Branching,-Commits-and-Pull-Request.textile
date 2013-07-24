@@ -53,6 +53,11 @@ Check it by command:
 ```
 $ git diff issue[number] upstream/master
 ```
+15. Remove issue branch after successful pull request:
+```
+$ git branch -D issue[number]
+$ git push origin :issue[number]
+```
 
 The "source of wisdom":https://github.com/sevntu-checkstyle/sevntu.checkstyle/wiki/Development-workflow-with-Git%3A-Fork%2C-Branching%2C-Commits%2C-and-Pull-Request.
 
