@@ -15,7 +15,7 @@ $ git checkout -b issue[number]
 ```
 5. Develop on **issue[number]** branch, but **Do not merge the upstream master with your development branch!!**
 
-6. Commit changes to **issue[number]** branch (commit message should be as "Issue #[issue number]: [issue title]". E.g. - "Issue #5: Create a simple server for logging events"):
+6. Commit changes to **issue[number]** branch (commit message should be as "Issue #[issue number]: [commit message]". E.g. - "Issue #5: simple server for logging events was created"):
 ```
 $ git add .
 $ git commit -m "commit message"
@@ -24,7 +24,7 @@ $ git commit -m "commit message"
 ```
 $ git push origin issue[number]
 ```
-8. Repeat steps 5-7 till development is complete. *Last commit should have the following format: "Issue #[issue number]: [issue title] - fixed"*
+8. Repeat steps 5-7 till development is complete. *Last commit should have the following format: "Issue #[issue number]: [commit message] - fixed"*
 9. Fetch upstream changes that were done by other contributors:
 ```
 $ git fetch upstream
