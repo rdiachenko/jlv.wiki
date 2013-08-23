@@ -1,4 +1,4 @@
-1. Download Eclipse Juno from "here":http://www.eclipse.org/downloads/packages/release/juno/sr1
+1. Download Eclipse from "here":http://www.eclipse.org/downloads/
 2. Install maven Eclipse plugin:
 ```
 Update site - http://download.eclipse.org/technology/m2e/releases
