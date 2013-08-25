@@ -43,3 +43,7 @@ Location: eclipse/eclipse-configs/jlv_checkstyle.xml
 - Choose "JLV Checkstyle config" and press "Set as Default"
 - Press Ok
 ```
+7. Install Eclemma - code coverage tool
+```
+Update site - http://update.eclemma.org/
+```
