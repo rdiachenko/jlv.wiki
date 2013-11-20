@@ -19,7 +19,7 @@ Update site - http://download.eclipse.org/egit/updates
 ```
 Update site - http://eclipse-cs.sf.net/update/
 ```
-6. Copy JLV/eclipse-configs into your eclipse folder
+6. Copy jlv/eclipse-configs into your eclipse folder
 6.1. Configure Eclipse formatter:
 ```
 - Go to Window > Preferences > Java > Code Style > Formatter
