@@ -1,13 +1,13 @@
-1. "Fork a repo":http://help.github.com/fork-a-repo/ **https://github.com/rdiachenko/JLV**.
+1. "Fork a repo":http://help.github.com/fork-a-repo/ **https://github.com/rdiachenko/jlv**.
 
-2. Clone the **JLV** project to your local pc (**username** - your Github user account name):
+2. Clone the **jlv** project to your local pc (**username** - your Github user account name):
 ```
-$ git clone git@github.com:username/JLV.git
+$ git clone git@github.com:username/jlv.git
 ```
 3. Configure remotes:
 ```
-$ cd JLV
-$ git remote add upstream git@github.com:rdiachenko/JLV.git
+$ cd jlv
+$ git remote add upstream git@github.com:rdiachenko/jlv.git
 ```
 4. Create a branch for new issue (the branch name should be as "issue[number]". E.g. - "issue7"):
 ```
