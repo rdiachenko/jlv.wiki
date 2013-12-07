@@ -47,3 +47,7 @@ Location: eclipse/eclipse-configs/jlv_checkstyle.xml
 ```
 Update site - http://update.eclemma.org/
 ```
+8. Install NatTable plugin
+```
+Update site - http://download.eclipse.org/nattable/releases/1.0.1/repository/
+```
