@@ -11,43 +11,9 @@ Update site - http://download.eclipse.org/technology/m2e/releases
 - Choose tycho lifecycle mapping and press Finish
 - After installing restart Eclipse
 ```
-4. EGit plugin:
-```
-Update site - http://download.eclipse.org/egit/updates
-```
-5. Install Checkstyle Eclipse plugin:
-```
-Update site - http://eclipse-cs.sf.net/update/
-```
-6. Copy jlv/eclipse-configs into your eclipse folder
-6.1. Configure Eclipse formatter:
+4. Configure Eclipse formatter:
 ```
 - Go to Window > Preferences > Java > Code Style > Formatter
-- Import eclipse/eclipse-configs/jlv_formatter_profile.xml
+- Import jlv/eclipse-formatter-profile.xml
 - Press Apply and Ok
-```
-6.2. Configure Eclipse clean up profile:
-```
-- Go to Window > Preferences > Java > Code Style > Clean Up
-- Import eclipse/eclipse-configs/jlv_cleanup_profile.xml
-- Press Apply and Ok
-```
-6.3. Create Checkstyle configuration:
-```
-- Go to Widnow > Preferences > Checkstyle
-- Press "New" button and in the opened dialog fill the fields as follows:
-Type: External Configuration File
-Name: JLV Checkstyle config
-Location: eclipse/eclipse-configs/jlv_checkstyle.xml
-- Press Ok
-- Choose "JLV Checkstyle config" and press "Set as Default"
-- Press Ok
-```
-7. Install Eclemma - code coverage tool
-```
-Update site - http://update.eclemma.org/
-```
-8. Install NatTable plugin
-```
-Update site - http://download.eclipse.org/nattable/releases/1.0.1/repository/
 ```
